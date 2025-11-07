@@ -1,7 +1,8 @@
 # Lost-Pit-DEMO-Showcase- 
 Portfolio Showcase: 'Lost Pit' Game Demo 
 
-> This is a portfolio showcase for "Lost Pit," a game demo I helped produce as part of a team, under the name 'Cautious Games'. 
+> This is a portfolio showcase for "Lost Pit," a game demo I helped produce as part of a two-person collaboration, under the name 'Cautious Games'.
+> *(In collaboration with [Citurinn](https://github.com/citurinn))*
 
 ## About The Game 
 Lost Pit is a 2D Platformer game, where you play as Zoya and try to get through the dangerous forest to find your lost brother. You will encounter lots of obstructions throught your adventure, but also will experience sweet and funny moments, and even make friends.
